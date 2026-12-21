@@ -1,3 +1,5 @@
+> **Bản cập nhật 1.1.0 đã phát hành.** [Tải gói cài Agent Kit 1.1.0](https://github.com/Fast-Tony/aidol-agent-kit/releases/tag/kit-v1.1.0) và chọn `aidol-agent-kit-1.1.0.zip` trong Assets. Gói cài có Room MCP tạo ảnh qua Chợ Bán Tool trên Windows và skill Studio Pro cập nhật cho đầu ra 1080p. Nội dung bên dưới mô tả bộ mã nguồn 1.0.0 trên nhánh `main`.
+
 # Aidol Agent Kit — Room + Event Router
 
 Bộ MCP và skill chính thức để Codex / Claude Code hỗ trợ khách sử dụng **Aidol Room Cloud** và **Aidol Event Router**.
